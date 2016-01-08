@@ -1,6 +1,4 @@
 
-<!DOCTYPE html>
-<html>
 <head>
 <meta charset="UTF-8">
 <link rel="shortcut icon" type="image/x-icon" href="style/favicon.ico"/>
@@ -1242,4 +1240,3 @@ scatterChart.setTitle({
     });
 </script>
 </body>
-</html>
