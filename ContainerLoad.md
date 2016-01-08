@@ -10,7 +10,7 @@
 ![](containerLoad/ContainerLoad_RespDist.png)
 
 ## Response Time Percentiles over Time(OK)
-![](containerLoad/ContainerLoad_Info.png)
+![](containerLoad/ContainerLoad_RespTime.png)
 
 
 
