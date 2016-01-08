@@ -1,4 +1,4 @@
-# Container Laod Test
+# Container Load Test
 
 You can find html report in folder
 
