@@ -1,6 +1,10 @@
 # Container Laod Test
 
-[HTML VERSION](containerLoad/html/index.html)
+You can find html report in folder
+
+    containerLoad/html
+
+Just open index.html in browser
 
 ## General Info
 ![](containerLoad/ContainerLoad_Info.png)
